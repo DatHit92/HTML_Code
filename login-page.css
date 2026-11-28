@@ -1,0 +1,72 @@
+#bbv-gate{display:none}
+
+html.bbv-guest,
+html.bbv-guest body{overflow:hidden!important}
+
+html.bbv-guest #bbv-gate{
+  position:fixed;
+  inset:0;
+  z-index:2147483000;
+  display:flex!important;
+  align-items:center;
+  justify-content:center;
+  background:radial-gradient(ellipse at center,#1a1a1a 0%,#050505 70%);
+  /* cuando elijas fondo: background:url(URL) center/cover no-repeat; */
+}
+
+#bbv-gate .bbv-gate-box{
+  padding:20px 24px;
+  background:rgba(10,10,10,.85);
+  border:1px solid #2a2a2a;
+  box-shadow:0 0 40px rgba(0,0,0,.8);
+  max-width:96vw;
+}
+
+#bbv-gate .loginllt{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:24px;
+}
+
+#bbv-gate label{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  color:#ccc;
+  font:bold 13px Georgia,serif;
+  text-transform:uppercase;
+}
+
+#bbv-gate label em{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  background:#8f1a14;
+  color:#fff;
+  font-style:normal;
+}
+
+#bbv-gate input.post{
+  width:200px;
+  height:32px;
+  padding:0 8px;
+  background:#080808;
+  border:1px solid #222;
+  color:#ddd;
+}
+
+#bbv-gate .button1{
+  height:34px;
+  padding:0 18px;
+  background:linear-gradient(#a52a22,#7a120d);
+  border:1px solid #5a0d09;
+  color:#fff;
+  font-size:12px;
+  font-weight:bold;
+  text-transform:uppercase;
+  cursor:pointer;
+}
