@@ -1,9 +1,9 @@
 #bbv-gate{display:none}
 
-html.bbv-guest,
-html.bbv-guest body{overflow:hidden!important}
+html:has(a[href*="/register"]),
+html:has(a[href*="/register"]) body{overflow:hidden!important}
 
-html.bbv-guest #bbv-gate{
+html:has(a[href*="/register"]) #bbv-gate{
   position:fixed;
   inset:0;
   z-index:2147483000;
