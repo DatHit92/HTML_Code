@@ -11,7 +11,7 @@ html:has(a[href*="/register"]) #bbv-gate{
   align-items:center;
   justify-content:center;
   background:radial-gradient(ellipse at center,#1a1a1a 0%,#050505 70%);
-  background:url(https://i.imgur.com/5gPLvdj.png) center/cover no-repeat;
+  background:url(https://i.imgur.com/UxyMKBl.png) center/cover no-repeat;
 }
 
 #bbv-gate .bbv-gate-box{
